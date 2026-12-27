@@ -1,0 +1,10 @@
+﻿Estou enviando um .zip com um site pronto (hamburgueria). Personalize para Trattoria Sapori Antichi, em R. Fiuza de Pontes, 786, Fortaleza, Ceará, Brasil, 60140-170. Leia o LEIA-ME.txt primeiro.
+
+O que fazer:
+- Antes de mexer, me pergunte de uma vez só o que faltar: logo, fotos, serviços ou produtos, preços, endereço, horários e redes sociais.
+- Mantenha a estrutura, as animações e o capricho do modelo. Troque o conteúdo, não o jeito.
+- Use a logo e as fotos originais que eu mandar e ajuste as cores do topo do CSS para combinar.
+- Nomes, preços, horários, avaliações e fotos do modelo são exemplos. Não invente informações: troque pelas que eu passar, apague a seção que não tiver conteúdo real e deixe [PREENCHER] onde faltar, com uma lista no final.
+- Nunca apresente as pessoas das fotos de exemplo como equipe ou clientes.
+- Confira no celular (360 px) e no computador, com contraste legível, uso pelo teclado e a opção de menos movimento.
+- No fim, me entregue o .zip pronto para publicar, com as mesmas pastas.

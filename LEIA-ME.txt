@@ -1,0 +1,36 @@
+SITE DE HAMBURGUERIA
+
+COMO ABRIR
+Descompacte a pasta e dê dois cliques em index.html. Não precisa instalar nada.
+
+O JEITO FÁCIL
+Mande a pasta inteira para o Claude com a logo, as fotos e o cardápio, e peça para trocar tudo.
+
+O QUE TROCAR, E ONDE
+- Produtos, preços, descrições e promoções: cardapio.js (tem explicação no topo).
+- Fotos dos produtos: pasta assets/menu. Use fotos quadradas, 640 x 640, em .webp.
+- Os dois burguers em destaque: index.html, na parte "signatures". As fotos recortadas são
+  assets/destaque-1.webp e destaque-2.webp (cada uma tem uma cópia "-pequeno", para o celular).
+- O burguer que se monta: as seis imagens assets/camada-... São pedaços do destaque-1.
+  Se trocar a foto do destaque 1, troque as camadas junto.
+- Logo: index.html, logo no começo do <body>, tem um aviso mostrando a linha.
+- Endereço, horário, tempo de entrega e avaliações: index.html.
+- WhatsApp: aparece na segunda linha do index.html (é o que a sacola usa) e nos links da página.
+- Cores: as duas primeiras linhas de :root, em styles.css. O resto muda sozinho.
+- Imagem que aparece ao mandar o link: assets/compartilhar.jpg. Depois de publicar, ponha
+  o endereço completo dela em og:image, no index.html.
+
+IMPORTANTE
+Preços, horários, endereço, nota e avaliações são exemplos. Troque pelos de verdade antes de
+publicar, ou apague a parte. As fotos também são ilustrativas: prefira as da própria casa.
+
+COMO PUBLICAR
+Suba a pasta inteira em netlify.com/drop (arraste e solte), na Vercel ou na sua hospedagem.
+
+SACOLA
+A pessoa escolhe os itens e o pedido abre pronto no WhatsApp. O site não cobra nem recebe
+pagamento.
+
+CRÉDITOS
+Letras Sofia Sans e Sacramento, licença aberta (SIL OFL). Animações com GSAP (licença gratuita
+em gsap.com/standard-license). Fotos do cardápio: Unsplash.
